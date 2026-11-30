@@ -1,4 +1,4 @@
-import { client } from "@/sanity/lib/client";
+// import { client } from "@/sanity/lib/client";
 import { groq } from "next-sanity";
 import { clientLVT } from "@/sanity/lib/clientLVT";
 import { urlForProyectos } from "@/sanity/lib/image";
@@ -14,16 +14,15 @@ async function ProyectosPage({ params }) {
       ...,
   }
   `;
-  const slug = params.id;
+  const { id } = await params;
 
-  const proyecto = await clientLVT.fetch(query, { slug });
+  const proyecto = await clientLVT.fetch(query, { slug: id });
 
-  if (!proyecto) return;
+  // if (!proyecto) return;
 
   return (
     <div className="mb-10 pt-5 pl-8">
       <div className="mb-10">
-        
         <Link
           href={"/proyectos"}
           className="flex items-center uppercase font-bold"
@@ -102,7 +101,7 @@ export async function generateStaticParams() {
     }
     `;
   const slugs = await clientLVT.fetch(query);
-  const slugRoutes = slugs.map((slug) => slug.slug.current);
+  const slugRoutes = slugs.map((s) => s.slug.current);
 
   return slugRoutes.map((slug) => ({
     slug,
@@ -115,10 +114,10 @@ export async function generateMetadata({ params }) {
       ...,
   }
   `;
-  const slug = params.id;
+  const {id} = await params;
 
-  const proyecto = await clientLVT.fetch(query, { slug });
+  const proyecto = await clientLVT.fetch(query, { slug:id });
   return {
-    title: `Project: ${proyecto.title}`,
+    title: proyecto ? `Project: ${proyecto.title}` : "Project not found",
   };
 }
