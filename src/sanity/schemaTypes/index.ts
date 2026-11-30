@@ -5,7 +5,8 @@ import {categoryType} from './categoryType'
 import {postType} from './postType'
 import {authorType} from './authorType'
 import { equipoType } from './equipo'
+import { proyectosType } from './proyectos'
 
 export const schema: { types: SchemaTypeDefinition[] } = {
-  types: [blockContentType, categoryType, postType,equipoType, authorType],
+  types: [blockContentType, categoryType, postType,equipoType, authorType, proyectosType],
 }

@@ -7,7 +7,8 @@ import Link from "next/link";
 
 const items = [
   { label: "Services", id: "secondSection", link: "/services", labelEs: "Servicios", linkEs: "/servicios" },
-  { label: "Clients", id: "firstSection", link: "/clients", labelEs: "Clientes", linkEs: "/clientes"  },
+  // { label: "Clients", id: "firstSection", link: "/clients", labelEs: "Clientes", linkEs: "/clientes"  },
+  { label: "Projects", id: "firstSection", link: "/proyectos", labelEs: "Proyectos", linkEs: "/proyectos"  },
   { label: "About Us", id: "fourthSection", link: "/nosotros", labelEs: "Nosotros", linkEs: "/nosotros" },
   { label: "Our Team", id: "thirdSection", link: "/team",  labelEs: "Equipo", linkEs: "/equipo" },
   { label: "Contact", id: "fifthSection", link: "/letsTalk",  labelEs: "Contacto", linkEs: "/contacto" },

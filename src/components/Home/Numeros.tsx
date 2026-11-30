@@ -8,10 +8,10 @@ const Numeros = () => {
 
       <div className="text-center text-2xl lg:text-5xl uppercase mb-6">En Números</div>
       <div className="flex gap-2 justify-between w-[90%] lg:w-3/4 mx-auto">
-        <p className="text-2xl"><span className=" block text-2xl lg:text-5xl font-extrabold">+11</span> años</p>
-        <p className="text-2xl"> <span className=" block text-2xl lg:text-5xl font-extrabold">+100</span> marcas</p>
-        <p className="text-2xl"><span className=" block text-2xl lg:text-5xl font-extrabold">+10</span> premios</p>
-        <p className="text-2xl"><span className=" block text-2xl lg:text-5xl font-extrabold">+30</span> equipo</p>
+        <p className="text-2xl"><span className=" block text-2xl lg:text-5xl font-extrabold text-[#FF1219]">+11</span> años</p>
+        <p className="text-2xl"> <span className=" block text-2xl lg:text-5xl font-extrabold text-[#FF1219]">+100</span> marcas</p>
+        <p className="text-2xl"><span className=" block text-2xl lg:text-5xl font-extrabold text-[#FF1219]">+10</span> premios</p>
+        <p className="text-2xl"><span className=" block text-2xl lg:text-5xl font-extrabold text-[#FF1219]">+30</span> equipo</p>
       </div>
       </div>
     </div>

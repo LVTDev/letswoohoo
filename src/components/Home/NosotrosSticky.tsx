@@ -115,12 +115,22 @@ const NosotrosSticky = () => {
           {/* SINGLE 2 */}
           <div className="spotlight-card w-3/4 mx-auto my-4 md:my-12 aspect-video">
             <div className="relative h-full w-full overflow-hidden rounded-lg">
-              <Image
+              {/* <Image
                 fill
                 sizes="(max-width: 768px) 75vw, 38vw"
                 className="object-cover"
                 src="https://cdn.sanity.io/images/5egex671/production/8bb2ab5dcf0833ba7f7acc84ef82fa65b8efceb9-1920x1080.jpg"
                 alt="Sin taboobs"
+              /> */}
+              <video
+                className="absolute inset-0 h-full w-full object-cover"
+                src="https://cdn.sanity.io/files/5egex671/production/f08a0434e946c3d8352984e4ec7784dd8d34d596.mp4"
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="metadata"
+                aria-label="Video de la agencia"
               />
             </div>
           </div>
