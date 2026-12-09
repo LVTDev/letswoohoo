@@ -33,12 +33,12 @@ const TrailerSlideAudio = ({ src, urlVertical, videoRef }: VideoSlideProps) => {
   const activeSrc = urlVertical && isMobile ? urlVertical : src;
 
   return (
-    <div className={` ${!!urlVertical ? "relative min-h-screen" : ""}`}>
+    <div className={` ${!!urlVertical ? "relative md:min-h-screen" : ""}`}>
       <video
         key={activeSrc} // remount when source changes (e.g. rotate/resize)
         ref={videoRef}
         data-testid="video"
-        className={`w-full ${!!urlVertical ?  "absolute top-0 left-1/2 h-[85vh] w-full -translate-x-1/2 object-cover object-center" : "h-[85vh] object-cover"} `} 
+        className={`w-full ${!!urlVertical ?  "absolute top-0 left-1/2 h-[85vh] w-full -translate-x-1/2 object-cover object-center" : "md:h-[85vh] md:object-cover"} `} 
         src={activeSrc}
         muted
         autoPlay
